@@ -1,0 +1,7 @@
+{
+  "name": "Zaha Vision: Interior Analysis",
+  "description": "Architectural analysis and image editing tool powered by Gemini 2.5 Flash Image. Generate Zaha Hadid style diagrams and edit interiors with text prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
